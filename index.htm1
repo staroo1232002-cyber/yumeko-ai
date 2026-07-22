@@ -1,0 +1,157 @@
+index.htm1<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>夢子電子邏輯助手</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background:
+        radial-gradient(circle at top, rgba(255, 45, 135, 0.35), transparent 35%),
+        linear-gradient(180deg, #16001f 0%, #07000d 55%, #000000 100%);
+      color: #fff;
+      text-align: center;
+      min-height: 100vh;
+      padding: 30px 18px;
+      box-sizing: border-box;
+    }
+
+    .container {
+      max-width: 430px;
+      margin: 0 auto;
+    }
+
+    .avatar {
+      width: 135px;
+      height: 135px;
+      margin: 10px auto 18px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #ff2d75, #7a2cff);
+      box-shadow: 0 0 35px rgba(255, 45, 135, 0.65);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 54px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffd56a;
+      font-size: 14px;
+      margin-bottom: 14px;
+      border: 1px solid rgba(255, 213, 106, 0.35);
+    }
+
+    h1 {
+      font-size: 30px;
+      margin: 8px 0 10px;
+      letter-spacing: 1px;
+    }
+
+    .slogan {
+      font-size: 18px;
+      color: #ffd56a;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .desc {
+      font-size: 15px;
+      color: #dddddd;
+      line-height: 1.8;
+      margin-bottom: 24px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .btn {
+      display: block;
+      padding: 15px 10px;
+      border-radius: 18px;
+      text-decoration: none;
+      color: #fff;
+      background: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+      font-weight: 700;
+    }
+
+    .main-btn {
+      display: block;
+      margin: 18px 0 14px;
+      padding: 17px;
+      border-radius: 999px;
+      text-decoration: none;
+      color: white;
+      background: linear-gradient(90deg, #ff2d75, #a832ff);
+      box-shadow: 0 0 28px rgba(255, 45, 135, 0.55);
+      font-size: 18px;
+      font-weight: 900;
+    }
+
+    .notice {
+      margin-top: 20px;
+      padding: 14px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #bbbbbb;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    .footer {
+      margin-top: 20px;
+      color: #777;
+      font-size: 12px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="avatar">夢</div>
+
+    <div class="badge">AI 電子邏輯助手</div>
+
+    <h1>夢子電子邏輯助手</h1>
+
+    <div class="slogan">輸贏交給遊戲，節奏交給邏輯。</div>
+
+    <div class="desc">
+      賽特、雷神、電子玩法都能問。<br>
+      幫你看懂遊戲節奏、抓好娛樂預算，<br>
+      不亂追、不亂衝，玩得更有邏輯。
+    </div>
+
+    <div class="grid">
+      <a class="btn" href="#">賽特玩法</a>
+      <a class="btn" href="#">雷神玩法</a>
+      <a class="btn" href="#">預算怎麼抓</a>
+      <a class="btn" href="#">今日優惠</a>
+      <a class="btn" href="#">剛剛輸了怎麼辦</a>
+      <a class="btn" href="#">人工客服</a>
+    </div>
+
+    <a class="main-btn" href="你的Dify聊天連結">開始和夢子聊天</a>
+
+    <div class="notice">
+      提醒：夢子提供的是玩法說明、娛樂預算與風險提醒，  
+      不提供保證獲利、必中或追輸建議。
+    </div>
+
+    <div class="footer">
+      iPhone 可使用 Safari 分享 → 加入主畫面
+    </div>
+  </div>
+</body>
+</html>
